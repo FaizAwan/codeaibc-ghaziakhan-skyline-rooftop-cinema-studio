@@ -1,2 +1,5 @@
-# codeaibc-ghaziakhan-skyline-rooftop-cinema-studio
-skyline-rooftop-cinema-studio by Ghazia Khan
+# skyline-rooftop-cinema-studio
+
+Built by **Ghazia Khan** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/ghaziakhan/skyline-rooftop-cinema-studio/
